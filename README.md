@@ -1,5 +1,7 @@
 # GROBID Paper PDF Skill
 
+[![skills.sh](https://skills.sh/b/askeer25/grobid-paper-pdf-skill)](https://skills.sh/askeer25/grobid-paper-pdf-skill/grobid-paper-pdf)
+
 An Agent Skill for processing scholarly PDF papers with a local Docker GROBID service.
 
 This skill helps AI coding agents such as Codex, Claude Code, Cursor, and other tools that support the `SKILL.md` format:
@@ -11,6 +13,12 @@ This skill helps AI coding agents such as Codex, Claude Code, Cursor, and other 
 - convert TEI into research-friendly JSON and RAG-ready JSONL chunks.
 
 ## Install
+
+With the skills.sh CLI:
+
+```bash
+npx skills add https://github.com/askeer25/grobid-paper-pdf-skill --skill grobid-paper-pdf
+```
 
 Copy the `grobid-paper-pdf/` folder into your agent's skills directory.
 
