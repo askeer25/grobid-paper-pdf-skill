@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+grobid-output/
+grobid-library/
+json-output/
+rag-chunks.jsonl
+*.pdf
+*.tei.xml
+*.metadata.json

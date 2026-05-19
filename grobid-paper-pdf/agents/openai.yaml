@@ -1,0 +1,4 @@
+interface:
+  display_name: "GROBID Paper PDF"
+  short_description: "Process scholarly PDFs with local GROBID"
+  default_prompt: "Use $grobid-paper-pdf to process academic PDFs with my local Docker GROBID service."
